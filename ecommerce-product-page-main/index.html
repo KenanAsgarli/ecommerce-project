@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beginner E-commerce Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenu">x</button>
+    <a href="#">Collections</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <header class="header">
+    <div class="header-left">
+      <img src="images/icon-menu.svg" alt="menu" class="mobile-menu-icon" id="openMenu">
+      <img src="images/logo.svg" alt="logo" class="logo">
+      
+      <nav class="desktop-nav">
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <div class="cart-wrapper">
+        <img src="images/icon-cart.svg" alt="cart" class="cart-icon" id="cartBtn">
+        <span class="badge" id="cartBadge">0</span>
+        
+        <div class="cart-box" id="cartBox">
+          <p class="cart-title">Cart</p>
+          <div class="cart-content" id="cartContent">
+            <p>Your cart is empty.</p>
+          </div>
+        </div>
+      </div>
+      <img src="images/image-avatar.png" alt="profile picture" class="profile-pic">
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="image-section">
+      <img src="images/image-product-1.jpg" alt="Sneakers" class="big-image" id="mainImage">
+      
+      <div class="thumbnail-row">
+        <img src="images/image-product-1-thumbnail.jpg" class="thumb active-thumb">
+        <img src="images/image-product-2-thumbnail.jpg" class="thumb">
+        <img src="images/image-product-3-thumbnail.jpg" class="thumb">
+        <img src="images/image-product-4-thumbnail.jpg" class="thumb">
+      </div>
+    </div>
+
+    <div class="text-section">
+      <h3 class="brand-name">SNEAKER COMPANY</h3>
+      <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+      <p class="description">
+        These low-profile sneakers are your perfect casual wear companion. Featuring a 
+        durable rubber outer sole, they’ll withstand everything the weather can offer.
+      </p>
+      
+      <div class="price-row">
+        <span class="final-price">$125.00</span>
+        <span class="discount-tag">50%</span>
+      </div>
+      <p class="old-price">$250.00</p>
+
+      <div class="button-row">
+        <div class="counter-box">
+          <button id="minusBtn">-</button>
+          <span class="number" id="quantityDisplay">0</span>
+          <button id="plusBtn">+</button>
+        </div>
+        
+        <button class="add-to-cart-btn" id="addToCartBtn">
+          <img src="images/icon-cart.svg" alt="cart">
+          Add to cart
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
